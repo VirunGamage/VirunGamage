@@ -37,4 +37,4 @@ A banking system for a microfinance bank, where the database is the boss and the
 Savings accounts (solo and joint), fixed deposits, transfers, and interest posted every 30 days, automatically. The app is not allowed to edit your balance. The database said no. 🙅
 
 </details>
-<p align="center"><i>Thanks for stopping by! Don't forget to ⭐ something on your way out.</i></p>
+<p align="center"><i>Thanks for stopping by!</i></p>
